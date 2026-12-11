@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-13T10:52:01.666Z",
+  "updated": "2026-12-11T06:17:09.000Z",
   "modules": [
     {
       "id": "countdown",
@@ -88,6 +88,50 @@
       "file": "map-1.0.0.zip",
       "size": 1412,
       "sha256": "a60f39ceccd43555a9d85dc9e5d394f76a8dc70be49d14d607c88ca6c5b8081f"
+    },
+    {
+      "id": "mega-menu",
+      "version": "1.0.2",
+      "name": {
+        "ru": "Мега-меню",
+        "en": "Mega menu",
+        "kk": "Мега-мәзір"
+      },
+      "description": {
+        "ru": "Меню шапки: пункты с подменю из блоков и модулей, как вкладки; списком, кнопкой или каталогом",
+        "en": "Header menu: items with submenus built from blocks and modules, like tabs; as a list, a button or a catalog",
+        "kk": "Тақырып мәзірі: блоктар мен модульдерден ішкі мәзірі бар тармақтар, қойындылар сияқты; тізім, батырма немесе каталог"
+      },
+      "author": "UCMS",
+      "ucms": ">=1.18.0",
+      "icon": "<path d=\"M2.5 4h13\"/><rect x=\"2.5\" y=\"7\" width=\"13\" height=\"8\" rx=\"1.5\"/><path d=\"M6.5 7v8M10.5 7v8\"/>",
+      "glyph": "",
+      "hasCode": true,
+      "file": "mega-menu-1.0.2.zip",
+      "size": 21026,
+      "sha256": "266314164af9de333becf1d715c61ae0faf5521e0d321e981934e79eb2871a9d"
+    },
+    {
+      "id": "mega-slider",
+      "version": "1.2.1",
+      "name": {
+        "ru": "Мега-слайдер",
+        "en": "Mega slider",
+        "kk": "Мега-слайдер"
+      },
+      "description": {
+        "ru": "Слайдер из блоков: у каждого слайда свой фон и свои блоки, колонки и модули; переходы, автопрокрутка, стрелки, точки, свайп",
+        "en": "Slider made of blocks: each slide has its own background and its own blocks, columns and modules; transitions, autoplay, arrows, dots, swipe",
+        "kk": "Блоктардан жасалған слайдер: әр слайдтың өз фоны және өз блоктары, бағандары мен модульдері бар; ауысулар, автоайналдыру, көрсеткілер, нүктелер, свайп"
+      },
+      "author": "UCMS",
+      "ucms": ">=1.19.0",
+      "icon": "<rect x=\"2\" y=\"3.5\" width=\"14\" height=\"9\" rx=\"1.5\"/><path d=\"m5.5 6.5-1.5 1.5 1.5 1.5M12.5 6.5 14 8l-1.5 1.5\"/><circle cx=\"7.5\" cy=\"15\" r=\".7\"/><circle cx=\"10.5\" cy=\"15\" r=\".7\"/>",
+      "glyph": "",
+      "hasCode": true,
+      "file": "mega-slider-1.2.1.zip",
+      "size": 28857,
+      "sha256": "98ad89f5042aea294c98aeee4a0d279652da9bc6006475a8bee7c7c4e485a603"
     },
     {
       "id": "pricing",
