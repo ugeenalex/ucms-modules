@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T06:17:09.000Z",
+  "updated": "2026-12-23T12:26:59.000Z",
   "modules": [
     {
       "id": "countdown",
@@ -134,8 +134,30 @@
       "sha256": "98ad89f5042aea294c98aeee4a0d279652da9bc6006475a8bee7c7c4e485a603"
     },
     {
-      "id": "pricing",
+      "id": "model-3d",
       "version": "1.0.0",
+      "name": {
+        "ru": "3D-модель",
+        "en": "3D model",
+        "kk": "3D-модель"
+      },
+      "description": {
+        "ru": "3D-модель GLB: вращение мышью и пальцем, медленное вращение в покое и при прокрутке, свой фон, просмотр в AR на телефоне",
+        "en": "GLB 3D model: rotate with mouse or finger, slow idle and scroll rotation, custom background, AR view on phones",
+        "kk": "GLB 3D-модель: тышқанмен және саусақпен айналдыру, тыныштықта және айналдырғанда баяу айналу, өз фоны, телефонда AR"
+      },
+      "author": "UCMS",
+      "ucms": ">=1.22.0",
+      "icon": "<path d=\"M9 1.8 15.2 5.4v7.2L9 16.2 2.8 12.6V5.4z\"/><path d=\"M2.8 5.4 9 9l6.2-3.6M9 9v7.2\"/>",
+      "glyph": "",
+      "hasCode": true,
+      "file": "model-3d-1.0.0.zip",
+      "size": 310830,
+      "sha256": "b0a98c3c40404e520357e695f571f73d6af7946f4cb8c8f46b71d9e7e746b4ad"
+    },
+    {
+      "id": "pricing",
+      "version": "1.1.0",
       "name": {
         "ru": "Тарифы",
         "en": "Pricing",
@@ -151,9 +173,9 @@
       "icon": "<path d=\"M3 9.5 9.5 3H15v5.5L8.5 15z\"/><circle cx=\"12\" cy=\"6\" r=\"1\"/>",
       "glyph": "",
       "hasCode": true,
-      "file": "pricing-1.0.0.zip",
-      "size": 1597,
-      "sha256": "dad717154328e300b6af90159a03c6cbb1ced41db766c9709550128c7339815d"
+      "file": "pricing-1.1.0.zip",
+      "size": 1813,
+      "sha256": "57947a15b73a2c0f6393348784d82109084ce169a330e0b8650ac9f345be57fe"
     },
     {
       "id": "quote",
