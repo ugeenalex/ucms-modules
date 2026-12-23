@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T12:26:59.000Z",
+  "updated": "2026-12-23T12:44:39.000Z",
   "modules": [
     {
       "id": "countdown",
@@ -135,7 +135,7 @@
     },
     {
       "id": "model-3d",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": {
         "ru": "3D-модель",
         "en": "3D model",
@@ -151,9 +151,9 @@
       "icon": "<path d=\"M9 1.8 15.2 5.4v7.2L9 16.2 2.8 12.6V5.4z\"/><path d=\"M2.8 5.4 9 9l6.2-3.6M9 9v7.2\"/>",
       "glyph": "",
       "hasCode": true,
-      "file": "model-3d-1.0.0.zip",
-      "size": 310830,
-      "sha256": "b0a98c3c40404e520357e695f571f73d6af7946f4cb8c8f46b71d9e7e746b4ad"
+      "file": "model-3d-1.0.1.zip",
+      "size": 310935,
+      "sha256": "08557eb92e33713bd264af16b11107b65acfbb6bfdcff93cd6f6ee7eb841bef4"
     },
     {
       "id": "pricing",
